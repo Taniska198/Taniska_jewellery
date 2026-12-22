@@ -1,0 +1,19 @@
+.product .buy, .product .add {width:100%;min-height:44px;padding:0 8px}
+.product .buy {margin-top:9px}
+#panelFooter .add {color:var(--wine);background:transparent;border:1px solid var(--wine)}
+.purchase {padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.purchase .photo {width:62px;flex:none}
+.purchase span:nth-child(2) {flex:1}
+.cost {margin:12px 0;font-size:14px}
+#delivery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px 0 28px}
+#delivery input {padding:9px 10px}
+#delivery h3,.receipt h3 {font-size:28px}
+#orderError {font-size:14px;color:var(--wine)}
+#orderError:not(:empty) {margin-top:8px}
+#place:disabled {opacity:.65}
+.receipt {background:#faebe1;padding:24px 15px;text-align:center;margin:20px 0;border-radius:8px}
+.receipt .eyebrow {justify-content:center}
+.receipt h3 {margin:12px 0 20px}
+.reference {overflow-wrap:anywhere;font-size:13px;font-weight:600;margin-top:5px}
+.setup {margin:20px 0}
+@media(max-height:550px) {#panelFooter:not(:empty) {padding:8px 15px} .panel-header {padding:4px 15px}}

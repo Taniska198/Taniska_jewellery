@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Taniska Jewels | Fine Jewellery</title>
+  <meta name="theme-color" content="#601c2b">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/checkout.css">
+  <script src="js/catalog.js" defer></script>
+  <script src="js/script.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+</head>
+<body>
+  <!-- Inline symbols keep the store usable without an icon service. -->
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="lotus" viewBox="0 0 56 48">
+      <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M28 2Q11 23 28 39Q45 23 28 2Z"/>
+        <path d="M28 39Q8 38 9 10Q25 17 28 39Q31 17 47 10Q48 38 28 39Z"/>
+        <path d="M28 39Q11 44 2 23Q16 23 28 39Q40 23 54 23Q45 44 28 39Z"/>
+        <path d="M12 43Q20 44 28 39Q36 44 44 43"/>
+      </g>
+      <path fill="currentColor" d="M28 15Q22 24 28 32Q34 24 28 15M28 41l2.5 3-2.5 3-2.5-3Z"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 20 20"><path stroke="none" fill="currentColor" d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.8"/><path d="m16.2 16.2 5.2 5.2"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C9 18.5 2 13.5 2 8.6 2 3 9 1 12 6.5 15 1 22 3 22 8.6 22 13.5 15 18.5 12 21Z"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1.2 14H2.8L4 7Z M8 9V6a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-6-6 6 6-6 6"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h14"/></symbol>
+  </svg>
+  <a class="skip" href="#products">Skip to jewellery</a>
+  <div class="announcement" id="home">
+    <svg><use href="#star"/></svg>Free shipping on orders above ₹5,000<svg><use href="#star"/></svg>
+  </div>
+  <header>
+    <div class="wrap header-inner">
+      <button class="icon" id="menuToggle" aria-expanded="false" aria-controls="navbar" aria-label="Menu"><svg><use href="#menu"/></svg></button>
+      <a class="brand" href="#home" aria-label="Taniska Jewels home">
+        <svg><use href="#lotus"/></svg><span>Taniska<small>Jewels</small></span>
+      </a>
+      <nav id="navbar" aria-label="Main">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#products" data-shop="All">Shop All</a>
+        <div class="dropdown">
+          <button id="categoryToggle" aria-expanded="false" aria-controls="categoryMenu">Categories <svg><use href="#down"/></svg></button>
+          <div id="categoryMenu" hidden>
+            <a href="#categories">All categories</a>
+            <a href="#products" data-shop="Rings">Rings</a>
+            <a href="#products" data-shop="Earrings">Earrings</a>
+            <a href="#products" data-shop="Necklaces">Necklaces</a>
+            <a href="#products" data-shop="Bracelets">Bracelets</a>
+            <a href="#products" data-shop="Gold">Gold</a>
+            <a href="#products" data-shop="Silver">Silver</a>
+            <a href="#products" data-shop="Diamond">Diamond</a>
+          </div>
+        </div>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <button class="icon" id="searchButton" aria-label="Search jewellery"><svg><use href="#search"/></svg></button>
+        <button class="icon" id="wishButton" aria-label="Wishlist"><svg><use href="#heart"/></svg><span class="count" id="wishCount" hidden></span></button>
+        <button class="icon" id="cartButton" aria-label="Shopping bag"><svg><use href="#bag"/></svg><span class="count" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <img class="campaign" src="images/collection.webp" alt="Gold and pearl necklace with matching drop earrings worn with a burgundy sari" fetchpriority="high">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="rule"><svg><use href="#star"/></svg></span>The Signature Collection</p>
+        <h1 id="headline">Timeless Beauty,<br><em>Modern Grace.</em></h1>
+        <p class="intro">Discover fine jewellery for everyday moments<br class="desktop"> and once-in-a-lifetime celebrations.</p>
+        <a class="cta" href="#products" data-shop="All">Shop Collection <svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap section" id="categories">
+      <h2 class="ornament">Shop by Category</h2>
+      <div class="grid">
+        <a class="category" href="#products" data-shop="Rings"><span class="visual rings"></span>Rings <svg><use href="#arrow"/></svg></a>
+        <a class="category" href="#products" data-shop="Necklaces"><span class="visual necklaces"></span>Necklaces <svg><use href="#arrow"/></svg></a>
+        <a class="category" href="#products" data-shop="Earrings"><span class="visual earrings"></span>Earrings <svg><use href="#arrow"/></svg></a>
+        <a class="category" href="#products" data-shop="Bracelets"><span class="visual bracelets"></span>Bracelets <svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap section" id="products">
+      <h2 class="ornament" tabindex="-1">Fine Jewellery</h2>
+      <div class="filters">
+        <label class="query"><svg><use href="#search"/></svg><input id="searchInput" type="search" aria-label="Search jewellery" placeholder="Search jewellery"></label>
+        <select id="categoryFilter" aria-label="Category">
+          <option value="All">All categories</option>
+          <optgroup label="Style"><option>Rings</option><option>Necklaces</option><option>Earrings</option><option>Bracelets</option></optgroup>
+          <optgroup label="Material"><option>Gold</option><option>Silver</option><option>Diamond</option></optgroup>
+        </select>
+        <select id="priceFilter" aria-label="Price">
+          <option value="all">All prices</option><option value="5000">Up to ₹5,000</option>
+          <option value="10000">Up to ₹10,000</option><option value="20000">Up to ₹20,000</option><option value="50000">Up to ₹50,000</option>
+        </select>
+        <select id="sort" aria-label="Sort by">
+          <option value="featured">Featured</option><option value="asc">Price low to high</option><option value="desc">Price high to low</option>
+        </select>
+      </div>
+      <div class="line results"><p id="matches" role="status"></p><button id="clear" class="text-link" hidden>Clear filters</button></div>
+      <div class="grid" id="productContainer"></div>
+    </section>
+    <section id="about">
+      <div class="story-photo" role="img" aria-label="A pair of gold jhumkas with pearl details"></div>
+      <div class="story-copy">
+        <p class="eyebrow">Our Story</p>
+        <h2>Jewellery that feels <em>like you.</em></h2>
+        <p>A silver chain you reach for every morning. A ring that takes you back to the day you said yes. At Taniska Jewels, we choose pieces for the memories you’ll make wearing them.</p>
+        <a href="#contact" class="text-link">Get in touch <svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+    <section id="contact" class="wrap section">
+      <h2 class="ornament">Contact Us</h2>
+      <form id="contactForm">
+        <label>Name<input required autocomplete="name" id="name" maxlength="80" pattern=".*\S.*"></label>
+        <label>Email<input required type="email" autocomplete="email" id="email"></label>
+        <label class="wide">Subject (optional)<input id="subject"></label>
+        <label class="wide">Message<textarea required id="message" rows="4"></textarea></label>
+        <p class="wide note">This demo form keeps your details on this page. No email will be sent.</p>
+        <button type="submit" class="cta wide">Send Message <svg><use href="#arrow"/></svg></button>
+        <p class="wide" id="contactMessage" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <a class="brand" href="#home"><svg><use href="#lotus"/></svg><span>Taniska<small>Jewels</small></span></a>
+      <div class="links"><a href="#home">Home</a><a href="#products" data-shop="All">Shop All</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div>
+      <small>© 2026 Taniska Jewels</small>
+    </div>
+  </footer>
+  <dialog id="drawer" aria-labelledby="drawerTitle">
+    <div class="panel">
+      <div class="line panel-header"><h2 id="drawerTitle"></h2><button class="icon" id="closePanel" aria-label="Close" autofocus><svg><use href="#close"/></svg></button></div>
+      <div id="panelContent"></div>
+      <div id="panelFooter"></div>
+    </div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
