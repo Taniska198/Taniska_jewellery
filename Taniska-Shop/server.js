@@ -105,8 +105,11 @@ if (require.main === module) {
     }
     db.close();
   } else {
-    const port = Number(process.env.PORT || 3000);
-    createServer(db).listen(port,'127.0.0.1',()=>console.log('Taniska Jewels at http://127.0.0.1:'+port));
+const port = Number(process.env.PORT || 3000);
+
+createServer(db).listen(port, '0.0.0.0', () => {
+    console.log(`Taniska Jewels running on port ${port}`);
+});
   }
 }
 module.exports = {createServer,database};
